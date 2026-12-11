@@ -1,0 +1,32 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local secrets and editor settings
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Taxi dataset: keep the download instructions under version control
+data/*
+!data/README.md
+train.csv
+test.csv
+sample_submission.csv
+
+# Generated predictions and fitted scikit-learn models
+submission*.csv
+predictions*.csv
+*.joblib
+*.pkl
+*.pickle
+models/
+outputs/
+cache/
